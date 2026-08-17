@@ -1,0 +1,78 @@
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+main,
+section,
+footer {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.use-grid > article,
+.feature-grid > article {
+  min-width: 0;
+  background-position: center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+}
+
+.use-grid article:nth-child(1) {
+  background-image: linear-gradient(180deg, rgba(7, 16, 23, 0.04), rgba(7, 16, 23, 0.22) 48%, rgba(7, 16, 23, 0.88)), url('../images/use-resort.jpg') !important;
+}
+
+.use-grid article:nth-child(2) {
+  background-image: linear-gradient(180deg, rgba(7, 16, 23, 0.04), rgba(7, 16, 23, 0.22) 48%, rgba(7, 16, 23, 0.88)), url('../images/use-home.jpg') !important;
+}
+
+.use-grid article:nth-child(3) {
+  background-image: linear-gradient(180deg, rgba(7, 16, 23, 0.04), rgba(7, 16, 23, 0.22) 48%, rgba(7, 16, 23, 0.88)), url('../images/use-business.jpg') !important;
+}
+
+.use-grid article:nth-child(4) {
+  background-image: linear-gradient(180deg, rgba(7, 16, 23, 0.04), rgba(7, 16, 23, 0.22) 48%, rgba(7, 16, 23, 0.88)), url('../images/use-rental.jpg') !important;
+}
+
+.feature-grid article:nth-child(1) { --feature-image: url('../images/technical.png'); }
+.feature-grid article:nth-child(2) { --feature-image: url('../images/about.png'); }
+.feature-grid article:nth-child(3) { --feature-image: url('../images/commercial.png'); }
+.feature-grid article:nth-child(4) { --feature-image: url('../images/a7.png'); }
+.feature-grid article:nth-child(5) { --feature-image: url('../images/r7.png'); }
+.feature-grid article:nth-child(6) { --feature-image: url('../images/interior.png'); }
+
+.feature-grid article {
+  background-image: linear-gradient(120deg, rgba(12, 20, 29, 0.76), rgba(23, 35, 44, 0.68)), var(--feature-image) !important;
+}
+
+.feature-grid article:hover {
+  background-image: linear-gradient(120deg, rgba(12, 20, 29, 0.6), rgba(23, 35, 44, 0.54)), var(--feature-image) !important;
+}
+
+@media (max-width: 760px) {
+  .trust-strip {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    justify-content: flex-start;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+  .use-cases {
+    padding: 75px 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .use-grid,
+  .feature-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .use-grid article {
+    height: 400px;
+  }
+}
